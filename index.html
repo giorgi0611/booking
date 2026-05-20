@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="stylce.css">
+    <script src="https://kit.fontawesome.com/5b65f980d4.js" crossorigin="anonymous"></script>
+</head>
+<body>
+    <div class="container">
+        <div class="poll">
+        <div class="header">
+            <div class="text">
+                <h1>How are we doing?</h1>
+            </div>
+            <div class="x"><img src="download (3).png" alt=""></div>
+        </div>
+        <div class="survey">
+            <div>
+                <img src="woman.jpg" alt="">
+            </div>
+            <div class="child">
+                <p>1 of 2</p>
+                <p>Its easy to select the accommodation type i need at this property</p>
+                <div class="option">
+                    <div><button class="btn" onclick="turnblue(this)">✓</button></div>
+                    <div>Strongly agree</div>
+                </div>
+                <div class="option">
+                    <div><button class="btn" onclick="turnblue(this)">✓</button></div>
+                    <div>Agree</div>
+                </div>
+                <div class="option">
+                    <div><button class="btn" onclick="turnblue(this)">✓</button></div>
+                    <div>Neutral</div>
+                </div>
+                <div class="option">
+                    <div><button class="btn" onclick="turnblue(this)">✓</button></div>
+                    <div>Disagree</div>
+                </div>
+                <div class="option">
+                    <div><button class="btn" onclick="turnblue(this)">✓</button></div>
+                    <div>Strongly disagree</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <div class="missing">
+        <p>Missing some information? <span class="answer">Yes</span> <span class="symbol">/</span> <span class="answer">No</span></p>
+    </div>
+
+    <div class="house">
+        <div>
+            <h1>House rules</h1>
+            <p class="text">Modern View of Planty Park takes special requests - add in the next step!</p>
+        </div>
+        <div><button>See availability</button></div>
+    </div>
+
+
+
+
+    <div class="description">
+        <div class="check-in">
+            <div class="check">
+                <div><img src="images.jpg" alt=""></div>
+                <div><p>Check in</p></div>
+            </div>
+            <div class="texts">
+                <p class="text">From 3:00 PM to 12:00 AM</p>
+                <p class="text2">You need to let the property know what time you'll be arriving in advance.</p>
+            </div>
+        </div>
+        <p class="line"></p>
+        <div class="check-out">
+            <div class="check">
+                <div><img src="download.jpg" alt=""></div>
+                <div><p>Check out</p></div>
+            </div>
+            <div class="texts">
+                <p class="text">Until 11:00 AM</p>
+            </div>
+        </div>
+        <p class="line"></p>
+        <div class="prepayment">
+            <div class="payment">
+                <div><img src="info.svg" alt=""></div>
+                <div class="text3">Cancellation/ prepayment</div>
+            </div>
+            <div class="texts">
+                <div class="text">Cancellation and prepayment policies vary according to accommodation type. <span>Enter your stay dates</span> and check the conditions of your selected option.</div>
+            </div>
+        </div>
+        <p class="line"></p>
+        <div class="damage">
+            <div class="damag">
+                <div><img src="info.svg" alt=""></div>
+                <div class="text3">Refundable damage deposit</div>
+            </div>
+            <div class="texts">
+                <div class="text">A damage deposit of 1,000 zł is required on arrival. That's about GEL 727. This will be collected by credit card. You should be reimbursed within 7 days of check-out. Your deposit will be refunded in full by credit card, subject to an inspection of the property.</div>
+            </div>
+        </div>
+        <p class="line"></p>
+        <div class="children">
+            <div class="beds">
+                <div><img src="users.svg" alt=""></div>
+                <div class="text3">Children & Beds</div>
+            </div>
+            <div class="texts">
+                <div class="text1">Child policies</div>
+                <div class="text4">Children of all ages are welcome.</div>
+                <div class="text5">To see correct prices and occupancy info, add the number and ages of children in your group to your search.</div>
+                <div class="text6">Crib and extra bed policies</div>
+                <div class="text7">Cribs and extra beds aren't available at this property.</div>
+            </div>
+        </div>
+        <p class="line"></p>
+        <div class="user">
+            <div class="use">
+                <div><img src="user.svg" alt=""></div>
+                <div><p>Age restriction</p></div>
+            </div>
+            <div class="texts">
+                <p class="text">The minimum age for check-in is 18</p>
+            </div>
+        </div>
+        <p class="line"></p>
+        <div class="cards">
+            <div class="card">
+                <div><img src="id-card.svg" alt=""></div>
+                <div><p>Cards accepted at this property</p></div>
+            </div>
+            <div class="cash">
+                <div><img src="images.png" alt=""></div>
+                <div><img src="download (1).jpg" alt=""></div>
+                <div><button>cash is not accepted</button></div>
+            </div>
+        </div>
+        <p class="line"></p>
+        <div class="smoking">
+            <div class="smoke">
+                <div><img src="no-smoking-svgrepo-com.svg" alt=""></div>
+                <div><p>Smoking</p></div>
+            </div>
+            <div class="smoker">
+                <div>Smoking is not allowed.</div>
+            </div>
+        </div>
+        <p class="line"></p>
+        <div class="smoking">
+            <div class="smoke">
+                <div><img src="bottle-of-milk-with-droplets-svgrepo-com.svg" alt=""></div>
+                <div><p>Parties</p></div>
+            </div>
+            <div class="smoker">
+                <div>Parties events are not allowed.</div>
+            </div>
+        </div>
+        <p class="line"></p>
+        <div class="smoking">
+            <div class="smoke">
+                <div><img src="half-moon-moon-svgrepo-com.svg" alt=""></div>
+                <div><p>Quiet hours</p></div>
+            </div>
+            <div class="smoker">
+                <div>Guests need be quiet between 10:00 PM and 8:00 AM.</div>
+            </div>
+        </div>
+        <p class="line"></p>
+        <div class="smoking">
+            <div class="smoke">
+                <div><img src="Pets-Paw--Streamline-Ultimate.png" alt=""></div>
+                <div><p>Pets</p></div>
+            </div>
+            <div class="smoker">
+                <div>Pets are not allowed.</div>
+            </div>
+        </div>
+    </div>
+
+
+    <div class="house">
+        <div>
+            <h1>The fine print</h1>
+            <p class="text">Must-know information for guests at this property</p>
+        </div>
+        <div><button>See availability</button></div>
+    </div>
+
+
+    <div class="note">
+        <div>Guests check-in themselves using self check-in instruction sent on the arrival date - please provide your arrival time.</div>
+        <div>There is no reception nor luggage storage in the building, these are only available at a different location.</div>
+        <div>All Guests pay the same price no matter the age - we have no special children policy.</div>
+        <div>The tax identification number should be provided before paying the fee if VAT invoice is required. If you need an invoice, please provide your details when making your reservation.</div>
+        <div>Extensive roadworks are carried out on the street next to the building; disruptions may occur from 7:00 am to 5:00 pm.</div>
+        <div>This property does not accommodate bachelor(ette) or similar parties.</div>
+        <div>Quiet hours are between 22:00:00 and 08:00:00.</div>
+        <div>A damage deposit of 1,000 zł is required on arrival. This will be collected by credit card. You should be reimbursed within 7 days of check-out. Your deposit will be refunded in full by credit card, subject to an inspection of the property.</div>
+        <div>When staying at the property with children, note that the property is legally obliged to apply standards for the protection of minors to determine the identity of the minors and their relationship with the adult they’re staying with.</div>
+    </div>
+
+    <div class="faq-container">
+        <h2>FAQs about Modern View of Planty Park</h2>
+        
+        <div class="faq-grid">
+            <div class="faq-column">
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>How many guests can sleep at Modern View of Planty Park?</span>
+                        <span class="arrow"><img src="Arrow-Down-1--Streamline-Ultimate.png" alt=""></span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Modern View of Planty Park can accommodate this group size: 2 guests.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>What kind of breakfast is served at Modern View of Planty Park?</span>
+                        <span class="arrow"><img src="Arrow-Down-1--Streamline-Ultimate.png" alt=""></span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Guests staying at Modern View of Planty Park can enjoy a highly-rated breakfast during their stay (guest review score: 7.1).</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>What are the check-in and check-out times at Modern View of Planty Park?</span>
+                        <span class="arrow"><img src="Arrow-Down-1--Streamline-Ultimate.png" alt=""></span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Check-in at Modern View of Planty Park is from 15:00, and check-out is until 11:00.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="faq-column">
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>How many bedrooms does Modern View of Planty Park have?</span>
+                        <span class="arrow"><img src="Arrow-Down-1--Streamline-Ultimate.png" alt=""></span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Modern View of Planty Park has the following number of bedrooms: 1 bedroom.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>How much does it cost to stay at Modern View of Planty Park?</span>
+                        <span class="arrow"><img src="Arrow-Down-1--Streamline-Ultimate.png" alt=""></span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>The prices at Modern View of Planty Park may vary depending on your stay (e.g. dates you select, hotel's policy etc.). See the prices by entering your dates.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>How far is Modern View of Planty Park from the center of Krakow?</span>
+                        <span class="arrow"><img src="Arrow-Down-1--Streamline-Ultimate.png" alt=""></span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Modern View of Planty Park is 450 m from the center of Krakow. All distances are measured in straight lines. Actual travel distances may vary.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    </div>
+
+    
+
+
+
+    <script src="./script.js"></script>
+</body>
+</html>

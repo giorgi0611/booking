@@ -1,0 +1,406 @@
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: auto;
+}
+.poll{
+    width: 1200px;
+    height: 355px;
+    border: 1px solid grey;
+    border-radius: 10px;
+    padding: 10px;
+}
+.header{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: relative;
+    bottom: 10px;
+}
+.text{
+    margin-left: 15px;
+    font-size: small;
+}
+.x{
+    margin-right: 15px;
+}
+.x img{
+    width: 25px;
+    height: 25px;
+}
+.survey{
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+.survey img{
+    width: 125px;
+    height: 125px;
+    position: relative;
+    bottom: 80px;
+}
+.option button{
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    background-color: white;
+    border: 1px solid grey;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+}
+.option{
+    display: flex;
+    gap: 10px;
+    margin-top: 20px;
+    font-size: large;
+}
+.house{
+    display: flex;
+    width: 1220px;
+    height: auto;
+    justify-content: space-between;
+    align-items: center;
+}
+.house .text{
+    font-size: x-large;
+    color: grey;
+    position: relative;
+    right: 15px;
+    bottom: 10px;
+}
+.house button{
+    width: 200px;
+    height: 45px;
+    background-color: rgb(45, 45, 254);
+    color: white;
+    border: none;
+    border-radius: 7px;
+    font-size: large;
+    font-weight: bold;
+}
+.missing{
+    position: relative;
+    left: 920px;
+    font-size: larger;
+    color: rgb(40, 40, 40);
+    font-weight: bold;
+}
+.answer{
+    color: blue;
+}
+.symbol{
+
+    color: black;
+}
+.description{
+    width: 1170px;
+    height: auto;
+    border: 1px solid rgb(215, 215, 215);
+    border-radius: 10px;
+    padding: 25px;
+}
+.check-in{
+    height: auto;
+    display: flex;
+    align-items: center;
+    gap: 250px;
+}
+.check-in img{
+    width: 40px;
+    height: 40px;
+}
+.check{
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+.check p{
+    font-weight: bolder;
+    font-size: x-large;
+}
+.check-in .text{
+    color: rgb(30, 30, 30);
+    font-size: 22px;
+    position: relative;
+    right: 15px;
+}
+.check-in .text2{
+    color: rgb(54, 54, 54);
+    font-size: 20px;
+}
+.check-out{
+    height: auto;
+    display: flex;
+    align-items: center;
+    gap: 250px;
+}
+.check-out img{
+    width: 40px;
+    height: 40px;
+}
+.check-out .text{
+    color: rgb(30, 30, 30);
+    font-size: 22px;
+    position: relative;
+    right: 25px;
+}
+.line{
+    width: 1170px;
+    border: 1px solid rgb(215, 215, 215);
+}
+.prepayment{
+    height: auto;
+    display: flex;
+    align-items: center;
+    gap: 250px;
+}
+.prepayment img{
+    width: 40px;
+    height: 40px;
+}
+.prepayment .text{
+    color: rgb(30, 30, 30);
+    font-size: 22px;
+    position: relative;
+    right: 195px;
+    width: 700px;
+    height: 40px;
+}
+.payment{
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+.text3{
+    font-weight: bolder;
+    font-size: x-large;
+    width: 270px;
+}
+.prepayment .text span{
+    color: rgb(75, 75, 255);
+}
+.prepayment .text span:hover{
+    color: orange;
+}
+.damage{
+    height: 140px;
+    display: flex;
+    gap: 250px;
+}
+.damage img{
+    width: 40px;
+    height: 40px;
+}
+.damage .text{
+    color: rgb(30, 30, 30);
+    font-size: 22px;
+    position: relative;
+    right: 215px;
+    width: 700px;
+    height: 40px;
+}
+.damag{
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    position: relative;
+    bottom: 50px;
+}
+.damage .text3{
+    font-weight: bolder;
+    font-size: x-large;
+    width: 290px;
+}
+.children{
+    height: auto;
+    display: flex;
+    align-items: center;
+    gap: 250px;
+}
+.children img{
+    width: 40px;
+    height: 40px;
+}
+.children .text1{
+    color: rgb(30, 30, 30);
+    font-size: 22px;
+    position: relative;
+    width: 700px;
+    height: 40px;
+}
+.beds{
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    position: relative;
+    bottom: 100px;
+}
+.children .text1, .text5{
+    font-weight: bolder;
+    font-size: x-large;
+    color: black;
+}
+.children .text1,.text4,.text7,.text5,.text6{
+    margin-top: 20px;
+    position: relative;
+    right: 180px;
+}
+.children .text4,.text7,.text6{
+    font-size: 22px;
+}
+.user{
+    height: auto;
+    display: flex;
+    align-items: center;
+    gap: 250px;
+}
+.user img{
+    width: 40px;
+    height: 40px;
+}
+.user .text{
+    font-size: 22px;
+    position: relative;
+    right: 80px;
+}
+.use{
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+.use p{
+    font-weight: bolder;
+    font-size: x-large;
+}
+.cards{
+    display: flex;
+    align-items: center;
+    gap: 110px;
+}
+.card{
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+.cards img{
+    width: 40px;
+    height: 40px;
+}
+.card p{
+    font-weight: bolder;
+    font-size: x-large;
+    width: 230px;
+}
+.cash{
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+.cash img{
+    width: 50px;
+    height: 30px;
+}
+.cash button{
+    width: 150px;
+    height: 30px;
+    border-radius: 6px;
+    border: 1px solid black;
+}
+.smoking{
+    display: flex;
+    align-items: center;
+    gap: 110px;
+}
+.smoke{
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+.smoking img{
+    width: 40px;
+    height: 40px;
+}
+.smoke p{
+    font-weight: bolder;
+    font-size: x-large;
+    width: 230px;
+}
+.smoker{
+    font-size: 22px;
+    position: relative;
+}
+.note{
+    width: 1180px;
+    border: 1px solid rgb(215, 215, 215);
+    padding: 20px;
+    border-radius: 10px;
+}
+.note div{
+    margin-top: 20px;
+    font-size: 20px;
+
+}
+.faq-container {
+    max-width: 1100px;
+}
+.faq-container h2 {
+    font-size: 24px;
+    margin-bottom: 30px;
+    font-weight: bold;
+}
+.faq-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0 40px;
+}
+.faq-item {
+    border-bottom: 1px solid #e7e7e7;
+    margin-bottom: 10px;
+}
+.faq-question {
+    width: 100%;
+    background: none;
+    border: none;
+    text-align: left;
+    padding: 18px 0;
+    font-size: 15px;
+    font-weight: 500;
+    color: #262626;
+    cursor: pointer;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+}
+.arrow {
+    position: relative;
+    width: 12px;
+    height: 12px;
+    flex-shrink: 0;
+    transition: transform 0.3s ease;
+}
+.faq-answer {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.3s ease-out;
+}
+.faq-answer p {
+    padding-bottom: 18px;
+    font-size: 14px;
+    line-height: 1.5;
+    color: #4a4a4a;
+}
+.faq-item.active .arrow {
+    transform: rotate(180deg);
+}
+.faq-item.active .faq-question {
+    font-weight: bold;
+}
+@media (max-width: 768px) {
+    .faq-grid {
+        grid-template-columns: 1fr;
+    }
+}
